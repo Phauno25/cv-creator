@@ -1,0 +1,50 @@
+:root {
+  --cv-header-bg: oklch(0.9779 0.0042 56.3756);
+  --cv-header-title: oklch(0.2178 0 0);
+  --cv-header-subtitle: oklch(0.465 0.147 24.9381);
+  --cv-header-icon: oklch(0.465 0.147 24.9381);
+  --cv-header-text: oklch(0.2178 0 0);
+  --cv-body-bg: oklch(0.9779 0.0042 56.3756);
+  --cv-body-title: oklch(0.465 0.147 24.9381);
+  --cv-body-title-bg: transparent;
+  --cv-body-text: oklch(0.2178 0 0);
+  --cv-body-item-title: oklch(0.2178 0 0);
+  --cv-body-item-subtitle: oklch(0.465 0.147 24.9381);
+  --cv-body-item-text: oklch(0.2178 0 0);
+  --cv-aside-bg: oklch(0.9431 0.0068 53.4442);
+  --cv-aside-title: oklch(0.465 0.147 24.9381);
+  --cv-aside-item-title: oklch(0.2178 0 0);
+  --cv-aside-text: oklch(0.4444 0.0096 73.639);
+  --cv-font-headings: Poppins, sans-serif;
+  --cv-font-body: Poppins, sans-serif;
+
+  --radius: 0.375rem;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --cv-header-bg: oklch(21.612% 0.00611 55.916);;
+  --cv-header-title: oklch(0.9699 0.0013 106.4238);
+  --cv-header-subtitle: oklch(66.64% 0.21558 25.202);
+  --cv-header-icon: oklch(66.64% 0.21558 25.202);
+  --cv-header-text: oklch(0.9699 0.0013 106.4238);
+  --cv-body-bg: oklch(21.612% 0.00611 55.916);
+  --cv-body-title: oklch(66.64% 0.21558 25.202);
+  --cv-body-title-bg: transparent;
+  --cv-body-text: oklch(0.9699 0.0013 106.4238);
+  --cv-body-item-title: oklch(0.9699 0.0013 106.4238);
+  --cv-body-item-subtitle: oklch(72.675% 0.17383 48.369);
+  --cv-body-item-text: oklch(0.9699 0.0013 106.4238);
+  --cv-aside-bg: oklch(26.848% 0.00627 34.067);
+  --cv-aside-title: oklch(72.675% 0.17383 48.369);
+  --cv-aside-item-title: oklch(0.9699 0.0013 106.4238);
+  --cv-aside-text: oklch(0.8687 0.0043 56.366);
+
+  --font-sans: Poppins, sans-serif;
+  --font-serif: Libre Baskerville, serif;
+  --font-mono: IBM Plex Mono, monospace;
+  --radius: 0.375rem;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}

@@ -1,0 +1,54 @@
+:root {
+  --cv-header-bg: oklch(1 0 0);
+  --cv-header-title: oklch(0 0 0);
+  --cv-header-subtitle: oklch(0.6489 0.237 26.9728);
+  --cv-header-icon: oklch(0.6489 0.237 26.9728);
+  --cv-header-text: oklch(0 0 0);
+  --cv-body-bg: oklch(1 0 0);
+  --cv-body-title: oklch(0.6489 0.237 26.9728);
+  --cv-body-title-bg: oklab(97.807% -0.03308 0.10045);
+  --cv-body-text: oklch(0 0 0);
+  --cv-body-item-title: oklch(0 0 0);
+  --cv-body-item-subtitle: oklch(0.6489 0.237 26.9728);
+  --cv-body-item-text: oklch(0 0 0);
+  --cv-aside-bg: oklch(1 0 0);
+  --cv-aside-title: oklch(0.6489 0.237 26.9728);
+  --cv-aside-item-title: oklch(0 0 0);
+  --cv-aside-text: oklch(0 0 0);
+  --cv-badge-radius: 0px;
+  --cv-font-headings: DM Sans, sans-serif;
+  --cv-font-body: DM Sans, sans-serif;
+
+  --font-sans: DM Sans, sans-serif;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: Space Mono, monospace;
+  --radius: 0px;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --cv-header-bg: oklch(0 0 0);
+  --cv-header-title: oklch(96.906% 0.20045 109.637);
+  --cv-header-subtitle: oklch(0.7044 0.1872 23.1858);
+  --cv-header-icon: oklch(0.7044 0.1872 23.1858);
+  --cv-header-text: oklch(1 0 0);
+  --cv-body-bg: oklch(32.109% 0.00004 271.152);
+  --cv-body-title: oklch(0 0 0);
+  --cv-body-title-bg: oklch(96.906% 0.20045 109.637);
+  --cv-body-text: oklch(1 0 0);
+  --cv-body-item-title: oklch(1 0 0);
+  --cv-body-item-subtitle: oklch(0.7044 0.1872 23.1858);
+  --cv-body-item-text: oklch(1 0 0);
+  --cv-aside-bg: oklch(0.3211 0 0);
+  --cv-aside-title: oklch(0.7044 0.1872 23.1858);
+  --cv-aside-item-title: oklch(1 0 0);
+  --cv-aside-text: oklch(1 0 0);
+
+  --font-sans: DM Sans, sans-serif;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: Space Mono, monospace;
+  --radius: 0px;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}

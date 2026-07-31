@@ -1,0 +1,50 @@
+:root {
+  --cv-header-bg: oklch(97.148% 0.01005 344.805);
+  --cv-header-title: oklch(22.756% 0.00154 16.344);
+  --cv-header-subtitle: oklab(62.09095% 0.17631 -0.0371);
+  --cv-header-icon: oklab(62.09095% 0.17631 -0.0371);
+  --cv-header-text: oklch(22.756% 0.00154 16.344);
+  --cv-body-bg: oklch(97.148% 0.01005 344.805);
+  --cv-body-title: oklab(62.09095% 0.17631 -0.0371);
+  --cv-body-title-bg: transparent;
+  --cv-body-text: oklch(22.756% 0.00154 16.344);
+  --cv-body-item-title: oklch(22.756% 0.00154 16.344);
+  --cv-body-item-subtitle: oklab(62.09095% 0.17631 -0.0371);
+  --cv-body-item-text: oklch(22.756% 0.00154 16.344);
+  --cv-aside-bg: oklch(94.887% 0.04297 323.43);
+  --cv-aside-title: oklab(62.09095% 0.17631 -0.0371);
+  --cv-aside-item-title: oklch(22.756% 0.00154 16.344);
+  --cv-aside-text: oklch(22.756% 0.00154 16.344);
+  --cv-font-headings: Poppins, sans-serif;
+  --cv-font-body: Poppins, sans-serif;
+
+  --radius: 0.4rem;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --cv-header-bg: oklch(94.887% 0.04297 323.43);
+  --cv-header-title: oklch(0.2902 0.0299 233.5352);
+  --cv-header-subtitle: oklch(54.226% 0.17724 349.739);
+  --cv-header-icon: oklch(54.226% 0.17724 349.739);
+  --cv-header-text: oklch(0.2902 0.0299 233.5352);
+  --cv-body-bg: oklch(94.887% 0.04297 323.43);
+  --cv-body-title: oklch(54.226% 0.17724 349.739);
+  --cv-body-title-bg: transparent;
+  --cv-body-text: oklch(0.2902 0.0299 233.5352);
+  --cv-body-item-title: oklch(0.2902 0.0299 233.5352);
+  --cv-body-item-subtitle: oklch(54.226% 0.17724 349.739);
+  --cv-body-item-text: oklch(0.2902 0.0299 233.5352);
+  --cv-aside-bg: oklch(54.226% 0.17724 349.739);
+  --cv-aside-title: oklch(94.887% 0.04297 323.43);
+  --cv-aside-item-title: oklch(97.148% 0.01005 344.805);
+  --cv-aside-text: oklch(97.148% 0.01005 344.805);
+
+  --font-sans: Poppins, sans-serif;
+  --font-serif: Lora, serif;
+  --font-mono: Fira Code, monospace;
+  --radius: 0.4rem;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}

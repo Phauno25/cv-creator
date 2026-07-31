@@ -1,0 +1,50 @@
+:root {
+  --cv-header-bg: oklch(1 0 0);
+  --cv-header-title: oklch(0.2101 0.0318 264.6645);
+  --cv-header-subtitle: oklch(0.6716 0.1368 48.513);
+  --cv-header-icon: oklch(0.6716 0.1368 48.513);
+  --cv-header-text: oklch(0.2101 0.0318 264.6645);
+  --cv-body-bg: oklch(1 0 0);
+  --cv-body-title: oklch(0.6716 0.1368 48.513);
+  --cv-body-title-bg: transparent;
+  --cv-body-text: oklch(0.2101 0.0318 264.6645);
+  --cv-body-item-title: oklch(0.2101 0.0318 264.6645);
+  --cv-body-item-subtitle: oklch(0.6716 0.1368 48.513);
+  --cv-body-item-text: oklch(0.2101 0.0318 264.6645);
+  --cv-aside-bg: oklch(97.964% 0.02501 196.998);
+  --cv-aside-title: oklch(53.596% 0.0398 196.114);
+  --cv-aside-item-title: oklch(53.596% 0.0398 196.114);
+  --cv-aside-text: oklch(0.2101 0.0318 264.6645);
+  --cv-font-headings: Geist Mono, ui-monospace, monospace;
+  --cv-font-body: Geist Mono, ui-monospace, monospace;
+
+  --radius: 0.75rem;
+  --tracking-normal: 0rem;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --cv-header-bg: oklch(0.1797 0.0043 308.1928);
+  --cv-header-title: oklch(95.514% 0.00011 271.152);
+  --cv-header-subtitle: oklch(77.934% 0.1228 50.056);
+  --cv-header-icon: oklch(77.934% 0.1228 50.056);
+  --cv-header-text: oklch(95.514% 0.00011 271.152);
+  --cv-body-bg: oklch(0.1797 0.0043 308.1928);
+  --cv-body-title: oklch(77.934% 0.1228 50.056);
+  --cv-body-title-bg: transparent;
+  --cv-body-text: oklch(95.514% 0.00011 271.152);
+  --cv-body-item-title: oklch(95.514% 0.00011 271.152);
+  --cv-body-item-subtitle: #9ccccc;
+  --cv-body-item-text: oklch(95.514% 0.00011 271.152);
+  --cv-aside-bg: oklch(0.1822 0 0);
+  --cv-aside-title: #9ccccc;
+  --cv-aside-item-title: oklch(95.514% 0.00011 271.152);
+  --cv-aside-text: oklch(95.514% 0.00011 271.152);
+
+  --font-sans: Geist Mono, ui-monospace, monospace;
+  --font-serif: serif;
+  --font-mono: JetBrains Mono, monospace;
+  --radius: 0.75rem;
+  --tracking-normal: 0rem;
+  --spacing: 0.25rem;
+}

@@ -1,0 +1,13 @@
+@import "./app-theme.css";
+
+@layer utilities {
+  .workspace-canvas {
+    background-color: color-mix(in srgb, var(--muted) 55%, var(--background));
+    background-image: radial-gradient(
+      circle,
+      color-mix(in srgb, var(--muted-foreground) 22%, transparent) 1px,
+      transparent 1px
+    );
+    background-size: 18px 18px;
+  }
+}

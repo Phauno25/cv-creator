@@ -1,0 +1,50 @@
+:root {
+  --cv-header-bg: oklch(1 0 0);
+  --cv-header-title: oklch(0.3588 0.1354 278.6973);
+  --cv-header-subtitle: oklch(0.6056 0.2189 292.7172);
+  --cv-header-icon: oklch(0.6056 0.2189 292.7172);
+  --cv-header-text: oklch(0.3588 0.1354 278.6973);
+  --cv-body-bg: oklch(1 0 0);
+  --cv-body-title: oklch(0.6056 0.2189 292.7172);
+  --cv-body-title-bg: transparent;
+  --cv-body-text: oklch(0.3588 0.1354 278.6973);
+  --cv-body-item-title: oklch(0.3588 0.1354 278.6973);
+  --cv-body-item-subtitle: oklch(0.6056 0.2189 292.7172);
+  --cv-body-item-text: oklch(0.3588 0.1354 278.6973);
+  --cv-aside-bg: oklch(1 0 0);
+  --cv-aside-title: oklch(0.6056 0.2189 292.7172);
+  --cv-aside-item-title: oklch(0.3588 0.1354 278.6973);
+  --cv-aside-text: oklch(0.3588 0.1354 278.6973);
+  --cv-font-headings: Roboto, sans-serif;
+  --cv-font-body: Roboto, sans-serif;
+
+  --radius: 0.625rem;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --cv-header-bg: oklch(0.2077 0.0398 265.7549);
+  --cv-header-title: oklch(0.9299 0.0334 272.7879);
+  --cv-header-subtitle: oklch(0.6056 0.2189 292.7172);
+  --cv-header-icon: oklch(0.6056 0.2189 292.7172);
+  --cv-header-text: oklch(0.9299 0.0334 272.7879);
+  --cv-body-bg: oklch(0.2077 0.0398 265.7549);
+  --cv-body-title: oklch(0.6056 0.2189 292.7172);
+  --cv-body-title-bg: transparent;
+  --cv-body-text: oklch(0.9299 0.0334 272.7879);
+  --cv-body-item-title: oklch(0.9299 0.0334 272.7879);
+  --cv-body-item-subtitle: oklch(0.6056 0.2189 292.7172);
+  --cv-body-item-text: oklch(0.9299 0.0334 272.7879);
+  --cv-aside-bg: oklch(0.2573 0.0861 281.2883);
+  --cv-aside-title: oklch(0.6056 0.2189 292.7172);
+  --cv-aside-item-title: oklch(0.9299 0.0334 272.7879);
+  --cv-aside-text: oklch(0.9299 0.0334 272.7879);
+
+  --font-sans: Roboto, sans-serif;
+  --font-serif: Playfair Display, serif;
+  --font-mono: Fira Code, monospace;
+  --radius: 0.625rem;
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
